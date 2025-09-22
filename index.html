@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ONG de Resgate de Animais</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Seção navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <a href="#inicio">
+          <img
+            href="#contato"
+            src="assets/image/logo.png"
+            alt="Logo ONG Amigos do coração"
+          />
+        </a>
+        <p>ONG Amigos do Coração</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#adote">Adote</a></li>
+          <li><a href="#eduque">Eduque-se</a></li>
+          <li><a href="#voluntario">Voluntário</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <img src="assets/image/Labrador.png" alt="Imagem de Labrador" />
+          <div>
+            <h1>Transforme vidas <span>com a adoção</span></h1>
+            <p>Missão, visão e valores da ONG.</p>
+            <a href="#adote"><button class="btn">Adote</button></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Cards -->
+      <section class="cards">
+        <div class="cards-info">
+          <div class="card">
+            <a href="#adote"
+              ><img
+                src="assets/image/pet.png"
+                alt="Imagem com icone de cachorro"
+              />
+              <strong>Adote um Pet</strong>
+              <p>Educação de qualidade</p></a
+            >
+          </div>
+          <div class="card">
+            <a href="#eduque">
+              <img src="assets/image/pata.png" alt="Imagem com icone de pata" />
+              <strong>Eduque-se</strong>
+              <p>Cidades e comunidades sustentáveis</p>
+            </a>
+          </div>
+          <div class="card">
+            <a href="#voluntario">
+              <img
+                src="assets/image/voluntario.png"
+                alt="Imagem com icone de doações/voluntariado"
+              />
+              <strong>Seja um Voluntário</strong>
+              <p>Parcerias e meios de implementação</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Adote -->
+      <section class="adote" id="adote">
+        <h2>Adote um Pet</h2>
+        <p>Conheça os animais disponíveis para adoção</p>
+        <div class="pets">
+          <div
+            class="pet-card"
+            onclick="abrirModal('Rex', 'Macho', '2 anos', 'Rex é um cão brincalhão e cheio de energia. Ele adora brincar com bolinhas e fazer caminhadas.')"
+          >
+            <img src="assets/image/rex.png" alt="Rex" />
+            <h3>Rex</h3>
+            <p>Sexo: Macho</p>
+            <button class="btn1">Ver detalhes</button>
+          </div>
+          <div
+            class="pet-card"
+            onclick="abrirModal ('Mia', 'Fêmea', '2 anos', 'Mia é uma gata carinhosa que adora colo e carinho. Muito sociável.')"
+          >
+            <img src="assets/image/mia.png" alt="Mia" />
+            <h3>Mia</h3>
+            <p>Sexo: Fêmea</p>
+            <button class="btn1">Ver detalhes</button>
+          </div>
+          <div
+            class="pet-card"
+            onclick="abrirModal('Bob', 'Macho', '1 ano', 'Bob é curioso e adora brincar com bolinhas. Perfeito para famílias.')"
+          >
+            <img src="assets/image/bob.png" alt="Bob" />
+            <h3>Bob</h3>
+            <p>Sexo: Macho</p>
+            <button class="btn1">Ver detalhes</button>
+          </div>
+          <div
+            class="pet-card"
+            onclick="abrirModal('Max', 'Macho', '1 ano', 'Max é muito brincalhão e sociável e se dá bem com as crianças.')"
+          >
+            <img src="assets/image/max.png" alt="Mia" />
+            <h3>Max</h3>
+            <p>Sexo: Macho</p>
+            <button class="btn1">Ver detalhes</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Div modal -->
+      <div class="modal" id="modal">
+        <div class="modal-content">
+          <span class="close" onclick="fecharModal()">&times;</span>
+          <h3 id="modal-nome"></h3>
+          <p id="modal-info"></p>
+        </div>
+      </div>
+
+      <!-- Seção eduque -->
+      <section class="eduque" id="eduque">
+        <h2>Eduque-se</h2>
+        <div class="column">
+          <div>
+            <ul>
+              <li>✅ Cuidados com os animais</li>
+              <li>✅ Treinamento e socialização</li>
+              <li>✅ Legislação e direitos animais</li>
+              <li>✅ Doações e apoio financeiro</li>
+            </ul>
+          </div>
+          <div>
+            <ul>
+              <li>✅ Não ao abandono</li>
+              <li>✅ Adoção responsável</li>
+              <li>✅ Lar temporário</li>
+              <li>✅ Resgate e reabilitação</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção voluntário -->
+      <section class="voluntario" id="voluntario">
+        <h2>Seja Voluntário</h2>
+        <form id="form-voluntario">
+          <input type="text" placeholder="Nome" required />
+          <input type="email" placeholder="E-mail" required />
+          <textarea placeholder="Mensagem" required></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <!-- Seção mapa -->
+      <section class="mapa" id="contato">
+        <h2>Localização</h2>
+        <iframe
+          src="https://www.google.com/maps?q=Sao%20Paulo&output=embed"
+          width="70%"
+          height="300"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 ONG Amigos do Coração</p>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
